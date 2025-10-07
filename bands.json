@@ -1,0 +1,802 @@
+[
+  {
+    "name": "Black Sabbath",
+    "genre": "Traditional Heavy Metal / NWOBHM",
+    "founded": 1968,
+    "city": "Birmingham, UK",
+    "lat": 52.53116608029593,
+    "lng": -1.8904
+  },
+  {
+    "name": "Judas Priest",
+    "genre": "Traditional Heavy Metal / NWOBHM",
+    "founded": 1969,
+    "city": "Birmingham, UK",
+    "lat": 52.44123391970406,
+    "lng": -1.8904
+  },
+  {
+    "name": "Iron Maiden",
+    "genre": "Traditional Heavy Metal / NWOBHM",
+    "founded": 1975,
+    "city": "London, UK",
+    "lat": 51.55236608029593,
+    "lng": -0.1278
+  },
+  {
+    "name": "Motörhead",
+    "genre": "Traditional Heavy Metal / NWOBHM",
+    "founded": 1975,
+    "city": "London, UK",
+    "lat": 51.48491695985203,
+    "lng": -0.06523425479256625
+  },
+  {
+    "name": "Accept",
+    "genre": "Traditional Heavy Metal / NWOBHM",
+    "founded": 1976,
+    "city": "Solingen, DE",
+    "lat": 51.1713,
+    "lng": 7.0845
+  },
+  {
+    "name": "Diamond Head",
+    "genre": "Traditional Heavy Metal / NWOBHM",
+    "founded": 1976,
+    "city": "Stourbridge, UK",
+    "lat": 52.4561,
+    "lng": -2.1437
+  },
+  {
+    "name": "Ozzy Osbourne",
+    "genre": "Traditional Heavy Metal / NWOBHM",
+    "founded": 1979,
+    "city": "London, UK",
+    "lat": 51.48491695985203,
+    "lng": -0.1903657452074337
+  },
+  {
+    "name": "Dio",
+    "genre": "Traditional Heavy Metal / NWOBHM",
+    "founded": 1982,
+    "city": "Los Angeles, US",
+    "lat": 34.097166080295935,
+    "lng": -118.2437
+  },
+  {
+    "name": "Manowar",
+    "genre": "Power Metal",
+    "founded": 1980,
+    "city": "Auburn, US",
+    "lat": 42.9317,
+    "lng": -76.5661
+  },
+  {
+    "name": "Loudness",
+    "genre": "Traditional Heavy Metal / NWOBHM",
+    "founded": 1981,
+    "city": "Osaka, JP",
+    "lat": 34.738666080295936,
+    "lng": 135.5023
+  },
+  {
+    "name": "Tang Dynasty",
+    "genre": "Traditional Heavy Metal / NWOBHM",
+    "founded": 1988,
+    "city": "Beijing, CN",
+    "lat": 39.9042,
+    "lng": 116.4074
+  },
+  {
+    "name": "Pentagram (Mezarkabul)",
+    "genre": "Traditional Heavy Metal / NWOBHM",
+    "founded": 1986,
+    "city": "Istanbul, TR",
+    "lat": 41.0082,
+    "lng": 28.9784
+  },
+  {
+    "name": "Mercyful Fate",
+    "genre": "Traditional Heavy Metal / NWOBHM",
+    "founded": 1981,
+    "city": "Copenhagen, DK",
+    "lat": 55.6761,
+    "lng": 12.5683
+  },
+  {
+    "name": "Metallica",
+    "genre": "Thrash Metal",
+    "founded": 1981,
+    "city": "Los Angeles, US",
+    "lat": 34.06609528298187,
+    "lng": -118.19208400682997
+  },
+  {
+    "name": "Megadeth",
+    "genre": "Thrash Metal",
+    "founded": 1983,
+    "city": "Los Angeles, US",
+    "lat": 34.01582167687016,
+    "lng": -118.21179956185784
+  },
+  {
+    "name": "Slayer",
+    "genre": "Thrash Metal",
+    "founded": 1981,
+    "city": "Huntington Park, US",
+    "lat": 33.9817,
+    "lng": -118.2251
+  },
+  {
+    "name": "Anthrax",
+    "genre": "Thrash Metal",
+    "founded": 1981,
+    "city": "New York, US",
+    "lat": 40.7128,
+    "lng": -74.006
+  },
+  {
+    "name": "Exodus",
+    "genre": "Thrash Metal",
+    "founded": 1979,
+    "city": "Richmond, US",
+    "lat": 37.9358,
+    "lng": -122.3477
+  },
+  {
+    "name": "Testament",
+    "genre": "Thrash Metal",
+    "founded": 1983,
+    "city": "Berkeley, US",
+    "lat": 37.8715,
+    "lng": -122.273
+  },
+  {
+    "name": "Kreator",
+    "genre": "Thrash Metal",
+    "founded": 1982,
+    "city": "Essen, DE",
+    "lat": 51.4556,
+    "lng": 7.0116
+  },
+  {
+    "name": "Sodom",
+    "genre": "Thrash Metal",
+    "founded": 1981,
+    "city": "Gelsenkirchen, DE",
+    "lat": 51.5177,
+    "lng": 7.0857
+  },
+  {
+    "name": "Destruction",
+    "genre": "Thrash Metal",
+    "founded": 1982,
+    "city": "Weil am Rhein, DE",
+    "lat": 47.5936,
+    "lng": 7.615
+  },
+  {
+    "name": "Sepultura",
+    "genre": "Thrash Metal",
+    "founded": 1984,
+    "city": "Belo Horizonte, BR",
+    "lat": -19.9167,
+    "lng": -43.9345
+  },
+  {
+    "name": "Voivod",
+    "genre": "Thrash Metal",
+    "founded": 1982,
+    "city": "Jonquière, CA",
+    "lat": 48.4167,
+    "lng": -71.25
+  },
+  {
+    "name": "Alien Weaponry",
+    "genre": "Thrash Metal",
+    "founded": 2010,
+    "city": "Waipu, NZ",
+    "lat": -35.996,
+    "lng": 174.447
+  },
+  {
+    "name": "Death",
+    "genre": "Death Metal",
+    "founded": 1983,
+    "city": "Orlando, US",
+    "lat": 28.5383,
+    "lng": -81.3792
+  },
+  {
+    "name": "Morbid Angel",
+    "genre": "Death Metal",
+    "founded": 1983,
+    "city": "Tampa, US",
+    "lat": 27.995566080295937,
+    "lng": -82.4572
+  },
+  {
+    "name": "Obituary",
+    "genre": "Death Metal",
+    "founded": 1984,
+    "city": "Tampa, US",
+    "lat": 27.905633919704066,
+    "lng": -82.4572
+  },
+  {
+    "name": "Cannibal Corpse",
+    "genre": "Death Metal",
+    "founded": 1988,
+    "city": "Buffalo, US",
+    "lat": 42.8864,
+    "lng": -78.8784
+  },
+  {
+    "name": "Bolt Thrower",
+    "genre": "Death Metal",
+    "founded": 1986,
+    "city": "Coventry, UK",
+    "lat": 52.4068,
+    "lng": -1.5197
+  },
+  {
+    "name": "Entombed",
+    "genre": "Death Metal",
+    "founded": 1987,
+    "city": "Stockholm, SE",
+    "lat": 59.37426608029594,
+    "lng": 18.0686
+  },
+  {
+    "name": "Carcass",
+    "genre": "Death Metal",
+    "founded": 1986,
+    "city": "Liverpool, UK",
+    "lat": 53.4084,
+    "lng": -2.9916
+  },
+  {
+    "name": "Vader",
+    "genre": "Death Metal",
+    "founded": 1983,
+    "city": "Olsztyn, PL",
+    "lat": 53.7784,
+    "lng": 20.4801
+  },
+  {
+    "name": "At the Gates",
+    "genre": "Melodic Death Metal",
+    "founded": 1990,
+    "city": "Gothenburg, SE",
+    "lat": 57.753866080295936,
+    "lng": 11.9746
+  },
+  {
+    "name": "In Flames",
+    "genre": "Melodic Death Metal",
+    "founded": 1990,
+    "city": "Gothenburg, SE",
+    "lat": 57.68641695985203,
+    "lng": 12.047494484829809
+  },
+  {
+    "name": "Dark Tranquillity",
+    "genre": "Melodic Death Metal",
+    "founded": 1989,
+    "city": "Gothenburg, SE",
+    "lat": 57.68641695985203,
+    "lng": 11.901705515170192
+  },
+  {
+    "name": "Arch Enemy",
+    "genre": "Melodic Death Metal",
+    "founded": 1995,
+    "city": "Halmstad, SE",
+    "lat": 56.6745,
+    "lng": 12.857
+  },
+  {
+    "name": "Amon Amarth",
+    "genre": "Melodic Death Metal",
+    "founded": 1992,
+    "city": "Tumba, SE",
+    "lat": 59.198,
+    "lng": 17.833
+  },
+  {
+    "name": "Eluveitie",
+    "genre": "Melodic Death Metal",
+    "founded": 2002,
+    "city": "Winterthur, CH",
+    "lat": 47.4988,
+    "lng": 8.7241
+  },
+  {
+    "name": "Jinjer",
+    "genre": "Progressive Metal / Metalcore",
+    "founded": 2009,
+    "city": "Donetsk, UA",
+    "lat": 48.0159,
+    "lng": 37.8029
+  },
+  {
+    "name": "Venom",
+    "genre": "Black Metal",
+    "founded": 1979,
+    "city": "Newcastle upon Tyne, UK",
+    "lat": 54.9783,
+    "lng": -1.6178
+  },
+  {
+    "name": "Bathory",
+    "genre": "Black Metal",
+    "founded": 1983,
+    "city": "Stockholm, SE",
+    "lat": 59.3293,
+    "lng": 18.156750957891553
+  },
+  {
+    "name": "Mayhem",
+    "genre": "Black Metal",
+    "founded": 1984,
+    "city": "Oslo, NO",
+    "lat": 59.958866080295934,
+    "lng": 10.7522
+  },
+  {
+    "name": "Darkthrone",
+    "genre": "Black Metal",
+    "founded": 1986,
+    "city": "Kolbotn, NO",
+    "lat": 59.81,
+    "lng": 10.8004
+  },
+  {
+    "name": "Emperor",
+    "genre": "Black Metal",
+    "founded": 1991,
+    "city": "Notodden, NO",
+    "lat": 59.5599,
+    "lng": 9.2625
+  },
+  {
+    "name": "Immortal",
+    "genre": "Black Metal",
+    "founded": 1991,
+    "city": "Bergen, NO",
+    "lat": 60.3913,
+    "lng": 5.3221
+  },
+  {
+    "name": "Enslaved",
+    "genre": "Black Metal",
+    "founded": 1991,
+    "city": "Haugesund, NO",
+    "lat": 59.4136,
+    "lng": 5.268
+  },
+  {
+    "name": "Dimmu Borgir",
+    "genre": "Black Metal",
+    "founded": 1993,
+    "city": "Oslo, NO",
+    "lat": 59.86893391970406,
+    "lng": 10.7522
+  },
+  {
+    "name": "Rotting Christ",
+    "genre": "Black Metal",
+    "founded": 1987,
+    "city": "Athens, GR",
+    "lat": 37.9838,
+    "lng": 23.7275
+  },
+  {
+    "name": "Behemoth",
+    "genre": "Black Metal",
+    "founded": 1991,
+    "city": "Gdańsk, PL",
+    "lat": 54.352,
+    "lng": 18.6466
+  },
+  {
+    "name": "Chthonic",
+    "genre": "Black Metal",
+    "founded": 1995,
+    "city": "Taipei, TW",
+    "lat": 25.033,
+    "lng": 121.5654
+  },
+  {
+    "name": "Candlemass",
+    "genre": "Doom / Gothic Metal",
+    "founded": 1984,
+    "city": "Stockholm, SE",
+    "lat": 59.28433391970407,
+    "lng": 18.0686
+  },
+  {
+    "name": "Pentagram",
+    "genre": "Doom / Gothic Metal",
+    "founded": 1971,
+    "city": "Arlington, US",
+    "lat": 38.87997,
+    "lng": -77.10677
+  },
+  {
+    "name": "Trouble",
+    "genre": "Doom / Gothic Metal",
+    "founded": 1979,
+    "city": "Chicago, US",
+    "lat": 41.8781,
+    "lng": -87.6298
+  },
+  {
+    "name": "Paradise Lost",
+    "genre": "Doom / Gothic Metal",
+    "founded": 1988,
+    "city": "Halifax, UK",
+    "lat": 53.727,
+    "lng": -1.8575
+  },
+  {
+    "name": "My Dying Bride",
+    "genre": "Doom / Gothic Metal",
+    "founded": 1990,
+    "city": "Bradford, UK",
+    "lat": 53.795,
+    "lng": -1.7594
+  },
+  {
+    "name": "Electric Wizard",
+    "genre": "Doom / Gothic Metal",
+    "founded": 1993,
+    "city": "Dorset (Wimborne), UK",
+    "lat": 50.802,
+    "lng": -1.983
+  },
+  {
+    "name": "Type O Negative",
+    "genre": "Doom / Gothic Metal",
+    "founded": 1989,
+    "city": "Brooklyn, US",
+    "lat": 40.6782,
+    "lng": -73.9442
+  },
+  {
+    "name": "Lacuna Coil",
+    "genre": "Doom / Gothic Metal",
+    "founded": 1994,
+    "city": "Milan, IT",
+    "lat": 45.4642,
+    "lng": 9.19
+  },
+  {
+    "name": "Moonspell",
+    "genre": "Doom / Gothic Metal",
+    "founded": 1992,
+    "city": "Lisbon, PT",
+    "lat": 38.7223,
+    "lng": -9.1393
+  },
+  {
+    "name": "Cradle of Filth",
+    "genre": "Doom / Gothic Metal",
+    "founded": 1991,
+    "city": "Ipswich, UK",
+    "lat": 52.0567,
+    "lng": 1.1482
+  },
+  {
+    "name": "Helloween",
+    "genre": "Power Metal",
+    "founded": 1984,
+    "city": "Hamburg, DE",
+    "lat": 53.5511,
+    "lng": 9.9937
+  },
+  {
+    "name": "Blind Guardian",
+    "genre": "Power Metal",
+    "founded": 1984,
+    "city": "Krefeld, DE",
+    "lat": 51.3392,
+    "lng": 6.5853
+  },
+  {
+    "name": "Stratovarius",
+    "genre": "Power Metal",
+    "founded": 1984,
+    "city": "Helsinki, FI",
+    "lat": 60.1699,
+    "lng": 24.9384
+  },
+  {
+    "name": "Rhapsody of Fire",
+    "genre": "Symphonic Power Metal",
+    "founded": 1993,
+    "city": "Trieste, IT",
+    "lat": 45.6495,
+    "lng": 13.7768
+  },
+  {
+    "name": "Angra",
+    "genre": "Power / Progressive Metal",
+    "founded": 1991,
+    "city": "São Paulo, BR",
+    "lat": -23.5505,
+    "lng": -46.6333
+  },
+  {
+    "name": "Sabaton",
+    "genre": "Power Metal",
+    "founded": 1999,
+    "city": "Falun, SE",
+    "lat": 60.606,
+    "lng": 15.6351
+  },
+  {
+    "name": "X Japan",
+    "genre": "Speed / Power Metal",
+    "founded": 1982,
+    "city": "Chiba, JP",
+    "lat": 35.6073,
+    "lng": 140.1063
+  },
+  {
+    "name": "Mägo de Oz",
+    "genre": "Symphonic / Folk Metal",
+    "founded": 1988,
+    "city": "Madrid, ES",
+    "lat": 40.4168,
+    "lng": -3.7038
+  },
+  {
+    "name": "Myrath",
+    "genre": "Progressive Metal",
+    "founded": 2001,
+    "city": "Ezzahra, TN",
+    "lat": 36.744,
+    "lng": 10.308
+  },
+  {
+    "name": "Nightwish",
+    "genre": "Symphonic / Folk Metal",
+    "founded": 1996,
+    "city": "Kitee, FI",
+    "lat": 62.0998,
+    "lng": 30.1446
+  },
+  {
+    "name": "Epica",
+    "genre": "Symphonic / Folk Metal",
+    "founded": 2002,
+    "city": "Reuver, NL",
+    "lat": 51.274,
+    "lng": 6.084
+  },
+  {
+    "name": "Within Temptation",
+    "genre": "Symphonic / Folk Metal",
+    "founded": 1996,
+    "city": "Waddinxveen, NL",
+    "lat": 52.0453,
+    "lng": 4.6513
+  },
+  {
+    "name": "Orphaned Land",
+    "genre": "Symphonic / Folk Metal",
+    "founded": 1991,
+    "city": "Petah Tikva, IL",
+    "lat": 32.087,
+    "lng": 34.8856
+  },
+  {
+    "name": "Bloodywood",
+    "genre": "Symphonic / Folk Metal",
+    "founded": 2016,
+    "city": "New Delhi, IN",
+    "lat": 28.6139,
+    "lng": 77.209
+  },
+  {
+    "name": "Dream Theater",
+    "genre": "Progressive Metal",
+    "founded": 1985,
+    "city": "Boston, US",
+    "lat": 42.3601,
+    "lng": -71.0589
+  },
+  {
+    "name": "Queensrÿche",
+    "genre": "Progressive Metal",
+    "founded": 1980,
+    "city": "Bellevue, US",
+    "lat": 47.6104,
+    "lng": -122.2007
+  },
+  {
+    "name": "Tool",
+    "genre": "Progressive Metal",
+    "founded": 1990,
+    "city": "Los Angeles, US",
+    "lat": 34.01582167687016,
+    "lng": -118.27560043814216
+  },
+  {
+    "name": "Opeth",
+    "genre": "Progressive Metal",
+    "founded": 1990,
+    "city": "Stockholm, SE",
+    "lat": 59.3293,
+    "lng": 17.980449042108447
+  },
+  {
+    "name": "Symphony X",
+    "genre": "Progressive Metal",
+    "founded": 1994,
+    "city": "Middletown, US",
+    "lat": 40.3943,
+    "lng": -74.1171
+  },
+  {
+    "name": "Meshuggah",
+    "genre": "Progressive Metal",
+    "founded": 1987,
+    "city": "Umeå, SE",
+    "lat": 63.8258,
+    "lng": 20.263
+  },
+  {
+    "name": "Gojira",
+    "genre": "Progressive Metal",
+    "founded": 1996,
+    "city": "Bayonne, FR",
+    "lat": 43.4929,
+    "lng": -1.4748
+  },
+  {
+    "name": "Strapping Young Lad",
+    "genre": "Industrial / Sludge / Post-Metal",
+    "founded": 1994,
+    "city": "Vancouver, CA",
+    "lat": 49.2827,
+    "lng": -123.1207
+  },
+  {
+    "name": "Mastodon",
+    "genre": "Progressive / Sludge Metal",
+    "founded": 2000,
+    "city": "Atlanta, US",
+    "lat": 33.749,
+    "lng": -84.388
+  },
+  {
+    "name": "Dir En Grey",
+    "genre": "Nu / Alternative / Metalcore",
+    "founded": 1997,
+    "city": "Osaka, JP",
+    "lat": 34.648733919704064,
+    "lng": 135.5023
+  },
+  {
+    "name": "Pantera",
+    "genre": "Groove Metal",
+    "founded": 1981,
+    "city": "Arlington, US",
+    "lat": 32.7357,
+    "lng": -97.1081
+  },
+  {
+    "name": "Machine Head",
+    "genre": "Groove Metal",
+    "founded": 1991,
+    "city": "Oakland, US",
+    "lat": 37.84936608029594,
+    "lng": -122.2711
+  },
+  {
+    "name": "Lamb of God",
+    "genre": "Groove Metal",
+    "founded": 1994,
+    "city": "Richmond, US",
+    "lat": 37.5407,
+    "lng": -77.436
+  },
+  {
+    "name": "Slipknot",
+    "genre": "Nu / Alternative / Metalcore",
+    "founded": 1995,
+    "city": "Des Moines, US",
+    "lat": 41.5868,
+    "lng": -93.625
+  },
+  {
+    "name": "System of a Down",
+    "genre": "Nu / Alternative / Metalcore",
+    "founded": 1994,
+    "city": "Glendale, US",
+    "lat": 34.1425,
+    "lng": -118.2551
+  },
+  {
+    "name": "Korn",
+    "genre": "Nu / Alternative / Metalcore",
+    "founded": 1993,
+    "city": "Bakersfield, US",
+    "lat": 35.3733,
+    "lng": -119.0187
+  },
+  {
+    "name": "Avenged Sevenfold",
+    "genre": "Nu / Alternative / Metalcore",
+    "founded": 1999,
+    "city": "Huntington Beach, US",
+    "lat": 33.6595,
+    "lng": -117.9988
+  },
+  {
+    "name": "Killswitch Engage",
+    "genre": "Nu / Alternative / Metalcore",
+    "founded": 1999,
+    "city": "Westfield, US",
+    "lat": 42.1251,
+    "lng": -72.7495
+  },
+  {
+    "name": "Parkway Drive",
+    "genre": "Nu / Alternative / Metalcore",
+    "founded": 2003,
+    "city": "Byron Bay, AU",
+    "lat": -28.644,
+    "lng": 153.612
+  },
+  {
+    "name": "Seether",
+    "genre": "Nu / Alternative / Metalcore",
+    "founded": 1999,
+    "city": "Pretoria, ZA",
+    "lat": -25.7479,
+    "lng": 28.2293
+  },
+  {
+    "name": "BABYMETAL",
+    "genre": "Nu / Alternative / Metalcore",
+    "founded": 2010,
+    "city": "Tokyo, JP",
+    "lat": 35.6895,
+    "lng": 139.6917
+  },
+  {
+    "name": "Rammstein",
+    "genre": "Industrial / Sludge / Post-Metal",
+    "founded": 1994,
+    "city": "Berlin, DE",
+    "lat": 52.52,
+    "lng": 13.405
+  },
+  {
+    "name": "Fear Factory",
+    "genre": "Industrial / Sludge / Post-Metal",
+    "founded": 1989,
+    "city": "Los Angeles, US",
+    "lat": 34.06609528298187,
+    "lng": -118.29531599317004
+  },
+  {
+    "name": "Neurosis",
+    "genre": "Industrial / Sludge / Post-Metal",
+    "founded": 1985,
+    "city": "Oakland, US",
+    "lat": 37.759433919704065,
+    "lng": -122.2711
+  },
+  {
+    "name": "Sleep",
+    "genre": "Industrial / Sludge / Post-Metal",
+    "founded": 1990,
+    "city": "San Jose, US",
+    "lat": 37.3382,
+    "lng": -121.8863
+  }
+]
